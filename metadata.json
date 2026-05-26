@@ -1,0 +1,6 @@
+{
+  "name": "Loop Live",
+  "description": "Premium IPTV Client player for Live TV channels, movies, and series.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
